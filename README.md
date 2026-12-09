@@ -6,10 +6,10 @@ Systems & security engineer · GhostWire maintainer · four published Rust crate
 |---|---|
 | Handle | `Phantomojo` (GitHub) · `PHANTOMOJO` (Codeberg) |
 | Name | M.I. Muriithi — Michael Irungu Muriithi |
-| Affiliation | BSc Cybersecurity & Digital Forensics, Open University of Kenya (Year 3, expected 2027) · GhostWire maintainer · initiated Obsidian Directive |
+| Affiliation | BSc Cybersecurity & Digital Forensics, Open University of Kenya (expected 2027) · GhostWire maintainer · initiated Obsidian Directive |
 | Location | Nairobi, Kenya |
 
-[GitHub](https://github.com/Phantomojo) · [Codeberg](https://codeberg.org/PHANTOMOJO) · [Website](https://www.ghostwire.cc/) · [dev.to](https://dev.to/phantomojo) · [LinkedIn](https://www.linkedin.com/in/michaelimuriithi) · [mirungu015@gmail.com](mailto:mirungu015@gmail.com)
+[GitHub](https://github.com/Phantomojo) · [Codeberg](https://codeberg.org/PHANTOMOJO) · [Website](https://phantomojo.ghostwire.cc/) · [dev.to](https://dev.to/phantomojo) · [LinkedIn](https://www.linkedin.com/in/michaelimuriithi) · [mirungu015@gmail.com](mailto:mirungu015@gmail.com)
 
 ## Verified evidence (as of 2026-11-25)
 
