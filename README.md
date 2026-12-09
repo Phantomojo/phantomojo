@@ -1,6 +1,6 @@
 # Phantomojo — Michael Irungu Muriithi
 
-Security-focused systems engineer in progress; pursuing a BSc in Cybersecurity & Digital Forensics at the Open University of Kenya (expected 2027). GhostWire maintainer; four published Rust crates.
+Systems & security engineer · GhostWire maintainer · four published Rust crates. Pursuing a BSc in Cybersecurity & Digital Forensics at the Open University of Kenya (expected 2027).
 
 | Anchor | Value |
 |---|---|
