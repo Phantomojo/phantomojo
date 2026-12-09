@@ -1,57 +1,82 @@
 # Phantomojo — Michael Irungu Muriithi
 
-Systems & security engineer · GhostWire maintainer · four published Rust crates. Pursuing a BSc in Cybersecurity & Digital Forensics at the Open University of Kenya (expected 2027).
+> I build the mesh that stays up when the infrastructure doesn't.
 
-| Anchor | Value |
-|---|---|
-| Handle | `Phantomojo` (GitHub) · `PHANTOMOJO` (Codeberg) |
-| Name | M.I. Muriithi — Michael Irungu Muriithi |
-| Affiliation | BSc Cybersecurity & Digital Forensics, Open University of Kenya (expected 2027) · GhostWire maintainer · initiated Obsidian Directive |
-| Location | Nairobi, Kenya |
+Systems & security engineer · GhostWire maintainer · four published Rust crates. Nairobi, Kenya.
 
-[GitHub](https://github.com/Phantomojo) · [Codeberg](https://codeberg.org/PHANTOMOJO) · [Website](https://phantomojo.ghostwire.cc/) · [dev.to](https://dev.to/phantomojo) · [LinkedIn](https://www.linkedin.com/in/michaelimuriithi) · [mirungu015@gmail.com](mailto:mirungu015@gmail.com)
+status: online · pre-1.0 · four crates published · third-party audit pending
 
-## Verified evidence (as of 2026-11-25)
+```text
+$ phantomojo --identity
+systems & security engineer
+ghostwire maintainer · four published rust crates
+nairobi, kenya
 
-- 28 public GitHub repos (24 non-fork) and 2 Codeberg repos.
-- Four crates.io packages owned by `Phantomojo`: sphinx-rs 0.1.1, ghostwire-dtn 0.1.0, hlc-rs 0.1.0, trust-store 0.1.0.
-- GhostWire line of record: 379 commits as of 2026-11-24.
-- Automation and AI agents contributed to this codebase; provenance is disclosed rather than hidden.
+$ phantomojo --now
+building offline-first mesh protocols in rust
+maintaining ghostwire (pre-1.0)
+pursuing a BSc in Cybersecurity & Digital Forensics
+at the Open University of Kenya (expected 2027)
+```
 
-## Flagship projects
+[Portfolio & hub](https://phantomojo.ghostwire.cc/) · [GhostWire site](https://www.ghostwire.cc/) · [crates.io](https://crates.io/users/phantomojo) · [DEV](https://dev.to/phantomojo) · [Codeberg](https://codeberg.org/PHANTOMOJO) · [LinkedIn](https://www.linkedin.com/in/michaelimuriithi) · [Email](mailto:mirungu015@gmail.com)
 
-### GhostWire — decentralized, offline-first encrypted P2P mesh
+---
 
-Rust protocol and reference node for communication without central infrastructure or continuous connectivity.
+## GhostWire — the mesh that doesn't need a center
+
+A Rust/libp2p protocol and reference node for communication when central infrastructure drops, links are intermittent, or you're offline. Messages move through whatever path exists: WiFi Direct, Bluetooth, LoRa, or delay-tolerant store-and-forward.
 
 - **Stack:** Rust, libp2p (GossipSub, Kademlia DHT), DTN store-carry-forward with PRoPHET.
-- **Crypto:** XChaCha20-Poly1305 AEAD; X25519 + ML-KEM-768 hybrid key exchange. Post-quantum interoperability is in code but not yet externally audited; pre-1.0.
-- **Routing:** four-layer stack — LightGBM → Gemma 4 → GNN → PRoPHET (GNN layer in progress).
+- **Crypto:** XChaCha20-Poly1305 AEAD; X25519 + ML-KEM-768 hybrid key exchange. Pre-1.0; post-quantum implementation is in code but not externally audited.
+- **Routing:** four-layer stack — LightGBM → Gemma 4 → GNN → PRoPHET. The GNN layer is in progress.
 - **Architecture:** application/API (Axum, WebSocket, CLI, TUI) → services (block store, mailbox, Sphinx) → routing → crypto → pluggable transports → libp2p mesh/DTN.
 
-[Website](https://www.ghostwire.cc/) · [Codeberg source](https://codeberg.org/PHANTOMOJO/GhostWire-secure-mesh-communication) · [GitHub mirror](https://github.com/Phantomojo/GhostWire-secure-mesh-communication) · [crates.io profile](https://crates.io/users/phantomojo) · [sphinx-rs crate](https://crates.io/crates/sphinx-rs)
+Four crates are published: `sphinx-rs` 0.1.1, `ghostwire-dtn` 0.1.0, `hlc-rs` 0.1.0, `trust-store` 0.1.0.
 
-### CERBERUS — bio-adaptive IoT honeynet
+[Project site](https://www.ghostwire.cc/) · [Codeberg](https://codeberg.org/PHANTOMOJO/GhostWire-secure-mesh-communication) · [GitHub mirror](https://github.com/Phantomojo/GhostWire-secure-mesh-communication) · [crates.io profile](https://crates.io/users/phantomojo) · [sphinx-rs](https://crates.io/crates/sphinx-rs)
 
-Academic research framework that emulates router and CCTV IoT services and correlates attacks across them.
+## CERBERUS — a honeynet that notices the pattern
+
+An academic research framework that emulates router and CCTV IoT services and correlates attacker behavior across them. It moves through scheduled fingerprint morphing, quorum-sensing correlation, suspicion scoring, canary tokens, and local analytics.
 
 - **Stack:** C (adaptation/correlation engines), Python (Cowrie SSH/Telnet services), nginx (static router/CCTV UIs), Docker Compose.
-- **Architecture:** scheduled fingerprint morphing → quorum-sensing correlation of probing across services → suspicion scoring and exploit-chain tracking → canary tokens for lateral movement → local analytics dashboard.
-- **Context:** developed at the Open University of Kenya as part of BSc Cybersecurity & Digital Forensics research.
+- **Context:** developed at the Open University of Kenya as part of BSc Cybersecurity & Digital Forensics research. It is a research framework, not a deployed product.
 
 [Source](https://github.com/Phantomojo/cerberus-honeypot) · [Citation](https://github.com/Phantomojo/cerberus-honeypot#citation)
 
-## Open-source portfolio
+## Backend, ledger & product work
 
-Full profile: [codeberg.org/PHANTOMOJO](https://codeberg.org/PHANTOMOJO) — source of truth for GhostWire. Broader public work spans:
+- **Vanta-ledger** — multi-company records/ERP-style platform: FastAPI, SQLAlchemy, Alembic, PostgreSQL, audit trails, business-process rules.
+- **Passua Bites** — full-stack food-delivery/commerce platform: tRPC, Drizzle ORM, Neon PostgreSQL, M-Pesa integration, deployed demo.
 
-- **Cybersecurity:** [GhostWire](https://github.com/Phantomojo/GhostWire-secure-mesh-communication), [CERBERUS](https://github.com/Phantomojo/cerberus-honeypot)
-- **Agritech:** [Maono](https://github.com/Phantomojo/maono-agriculture-platform), [Mali-Connect](https://github.com/Phantomojo/mali-connect-app)
-- **Fintech:** [Passua Bites](https://github.com/Phantomojo/passua-bites-web), [Vanta Ledger](https://github.com/Phantomojo/Vanta-ledger)
-- **Climate / geo analytics:** [ORUN.IO](https://github.com/Phantomojo/ORUN.IO)
+Both are listed on the [portfolio hub](https://phantomojo.ghostwire.cc/) with the rest of the build.
+
+---
+
+## How I work
+
+I take systems apart, find the overlooked weakness, and build the next version. I publish limitations next to claims: the GNN routing layer is in progress; post-quantum is not externally audited; GhostWire is pre-1.0. Automation and AI agents are part of the toolchain, and provenance is disclosed rather than hidden.
+
+**Stack:** Rust, Python, C, TypeScript/JavaScript, Linux, Git, PostgreSQL, FastAPI, tRPC/Drizzle, Docker, libp2p.
+
+**Also:** initiator of Obsidian Directive, an independent security research initiative.
+
+---
+
+## Snapshot
+
+2026-11-25: 28 public GitHub repositories (24 non-fork) · 2 Codeberg repositories · 4 crates.io packages owned by `Phantomojo` · 379 commits on GhostWire's line of record (2026-11-24) · ~124K source lines measured 2026-11-25.
+
+## Education
+
+**BSc Cybersecurity & Digital Forensics** — Open University of Kenya (expected 2027).
+The OUK Progressive Certificate was awarded 2026-11-27; it is not a degree.
+
+---
 
 ## Contact
 
 Rust systems, protocol design and security research. Nairobi, Kenya — remote work.
 
-[Email](mailto:mirungu015@gmail.com) · [GitHub](https://github.com/Phantomojo) · [Codeberg](https://codeberg.org/PHANTOMOJO) · [LinkedIn](https://www.linkedin.com/in/michaelimuriithi)
+[Email](mailto:mirungu015@gmail.com) · [Portfolio](https://phantomojo.ghostwire.cc/) · [GitHub](https://github.com/Phantomojo) · [Codeberg](https://codeberg.org/PHANTOMOJO) · [LinkedIn](https://www.linkedin.com/in/michaelimuriithi)
